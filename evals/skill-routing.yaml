@@ -217,3 +217,29 @@
     - perspective-context
   should_not_load:
     - programmable-doc-review
+
+- query: "帮我画这张业务的 DAG，审一下回归里控制了活跃度和转化率是不是引入了碰撞点偏差或过度控制，怎么选后门调整集"
+  should_load:
+    - pearl-causality
+  should_not_load:
+    - systematic-debugging
+    - frontier-search
+
+- query: "这个随机实验有 35% 的人不依从，应该报 ITT、CACE 还是 IV 界？另外怎么算单个病例的 PN 归因概率"
+  should_load:
+    - pearl-causality
+  should_not_load:
+    - paper-reader
+    - prompt-badcase-advisor
+
+- query: "按整体看新策略有效、按用户分层看反而变差（Simpson 悖论），帮我用因果图判断该信哪一边，并区分受控直接效应和自然直接效应"
+  should_load:
+    - pearl-causality
+  should_not_load:
+    - perspective-context
+    - systematic-debugging
+
+- query: "这个 XGBoost 分类模型线上 AUC 只有 0.78，帮我调一下特征工程、学习率和树深提升预测准确率"
+  should_load: []
+  should_not_load:
+    - pearl-causality

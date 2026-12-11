@@ -20,6 +20,7 @@ These skills help you think through problems before writing code.
 - **deli-autoresearch** — Protocol framework for unattended long-horizon autonomous research runs with file-backed state, stall detection, and heartbeat watchdogs.
 - **programmable-doc-review** — Audit and tighten technical docs until coding agents can implement them consistently, with clear agent-fill vs human-escalation boundaries.
 - **perspective-context** — Reshape large mixed materials into a focused intermediate representation before audit, diagnosis, or improvement.
+- **pearl-causality** — Structural causal inference workflow and audit protocol based on Judea Pearl's *Causality* (DAGs, back-door/front-door, do-calculus, mediation, noncompliance/IV bounds, counterfactuals, and attribution).
 
 ## Development
 
