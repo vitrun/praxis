@@ -1,0 +1,4 @@
+interface:
+  display_name: "RP 训练数据诊断与治理"
+  short_description: "从角色扮演失误反查训练覆盖，核实有效示范，指导补样、修稿与准出"
+  default_prompt: "用 $roleplay-training-data 从这批 RP 坏例提炼上下文模式，回查训练集哪些场景缺样、哪些已有输入缺有效示范，并给出修订和验证建议。"

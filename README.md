@@ -16,6 +16,7 @@ These skills help you think through problems before writing code.
 - **route-driven-work** — Convert route-clear coding goals into durable work routes with slice scratchpads, validation, guardrails, and commit discipline.
 - **frontier-search** — Search experiment axes for better Pareto frontiers before choosing an implementation route.
 - **prompt-badcase-advisor** — Diagnose prompt badcases with evidence-backed attribution and human-reviewable advice, without auto-applying prompt patches.
+- **roleplay-training-data** — Trace role-play failures to gaps in training examples, design targeted revisions or sampling, and verify acceptance, training inputs and transfer to multi-turn play.
 - **harden-preference-data** — Design shortcut-resistant DPO/RLHF/RLAIF preference data with same-context hard negatives and utility validation.
 - **deli-autoresearch** — Protocol framework for unattended long-horizon autonomous research runs with file-backed state, stall detection, and heartbeat watchdogs.
 - **programmable-doc-review** — Audit and tighten technical docs until coding agents can implement them consistently, with clear agent-fill vs human-escalation boundaries.

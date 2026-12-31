@@ -243,3 +243,60 @@
   should_load: []
   should_not_load:
     - pearl-causality
+
+- query: "看下这个角色扮演模型的训练集，Target 怎么合成的，哪些旧稿实际进了训练？"
+  should_load:
+    - roleplay-training-data
+
+- query: "回顾 RP 训练数据的改进经验，审一下这批修订稿。除了口癖，还要看换人和新支线带来的维护负担"
+  should_load:
+    - roleplay-training-data
+
+- query: "这批单人角色扮演训练稿只有纯文本，评审有些引文对不上，先校准一下，哪些要补判、重写、原样留用？"
+  should_load:
+    - roleplay-training-data
+
+- query: "角色扮演 SFT 有多语言同题多档，按回复实长回填后有没有撞档或把教师引导带进学生输入？"
+  should_load:
+    - roleplay-training-data
+
+- query: "Audit the on-policy rejected replies and length shortcuts in these role-play preference pairs before DPO."
+  should_load:
+    - roleplay-training-data
+    - harden-preference-data
+
+- query: "分析 RP 多轮 badcase 的 context pattern，回查训练集是缺这类输入，还是 Target 没示范怎么处理。"
+  should_load:
+    - roleplay-training-data
+
+- query: "从角色扮演历史里挖语义难根，旧回复先遮住。哪些值得修原稿，哪些要定向补样？"
+  should_load:
+    - roleplay-training-data
+
+- query: "Our role-play training rewrites win single-turn reviews. Can short continuations tell us which examples will improve free play after fine-tuning?"
+  should_load:
+    - roleplay-training-data
+
+- query: "角色扮演训练集剔除了很多凑人稿，需要按删掉的数量补同类样本吗？"
+  should_load:
+    - roleplay-training-data
+
+- query: "只复核 RP 多轮评测中的判错轮次和同题对照，保留原分，不做数据迭代"
+  should_load: []
+  should_not_load:
+    - roleplay-training-data
+
+- query: "只对比两个 RP 权重在多轮评测里的排名，不追训练数据"
+  should_load: []
+  should_not_load:
+    - roleplay-training-data
+
+- query: "给我的互动小说写下一轮对白，别加新人"
+  should_load: []
+  should_not_load:
+    - roleplay-training-data
+
+- query: "帮我给普通商品推荐训练集拆分时间窗口，检查特征穿越"
+  should_load: []
+  should_not_load:
+    - roleplay-training-data
